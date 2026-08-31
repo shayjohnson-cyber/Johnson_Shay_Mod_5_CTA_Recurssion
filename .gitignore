@@ -1,0 +1,14 @@
+# Compiled Java files
+*.class
+
+# Eclipse specific files and folders
+.metadata/
+bin/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS files
+.DS_Store
+Thumbs.db
